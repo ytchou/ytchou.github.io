@@ -803,6 +803,44 @@
     "screenshotCapturedDate": "2026-10-05"
   },
   {
+    "id": "motion",
+    "group": "components-motion",
+    "name": "Motion",
+    "url": "https://motion.dev/",
+    "screenshot": "/images/resources/catalogs/motion.webp",
+    "tags": ["motion", "React", "open source"],
+    "description": {
+      "en": "The open-source animation library behind many React motion kits, with springs, gestures, layout and scroll animations, plus a vanilla JavaScript and Vue version.",
+      "zh": "許多 React 動態元件庫背後使用的開源動畫函式庫，支援 spring、手勢、版面與捲動動畫，也提供純 JavaScript 與 Vue 版本。"
+    },
+    "bestFor": {
+      "en": "Building your own interface motion in React instead of copying a prebuilt animated component.",
+      "zh": "在 React 裡自己打造介面動態，而不是直接複製現成的動畫元件。"
+    },
+    "addedDate": "2026-12-29",
+    "lastCheckedDate": "2026-12-29",
+    "screenshotCapturedDate": "2026-12-29"
+  },
+  {
+    "id": "anime-js",
+    "group": "components-motion",
+    "name": "Anime.js",
+    "url": "https://animejs.com/",
+    "screenshot": "/images/resources/catalogs/anime-js.webp",
+    "tags": ["motion", "JavaScript", "open source"],
+    "description": {
+      "en": "A lightweight, framework-agnostic JavaScript animation engine for CSS properties, SVG, DOM attributes, and plain objects, with timelines, staggering, and scroll-driven playback.",
+      "zh": "輕量、不綁定框架的 JavaScript 動畫引擎，可為 CSS 屬性、SVG、DOM 屬性與一般物件製作動畫，支援時間軸、交錯動畫與捲動觸發播放。"
+    },
+    "bestFor": {
+      "en": "Choreographing multi-step or SVG animations on a site that does not use React.",
+      "zh": "在不使用 React 的網站上，編排多步驟或 SVG 動畫。"
+    },
+    "addedDate": "2026-12-29",
+    "lastCheckedDate": "2026-12-29",
+    "screenshotCapturedDate": "2026-12-29"
+  },
+  {
     "id": "excalidraw",
     "group": "type-icons-diagrams",
     "name": "Excalidraw",
@@ -839,6 +877,25 @@
     "addedDate": "2026-10-02",
     "lastCheckedDate": "2026-10-02",
     "screenshotCapturedDate": "2026-10-05"
+  },
+  {
+    "id": "motion-canvas",
+    "group": "type-icons-diagrams",
+    "name": "Motion Canvas",
+    "url": "https://motioncanvas.io/",
+    "screenshot": "/images/resources/catalogs/motion-canvas.webp",
+    "tags": ["animated diagrams", "TypeScript", "open source"],
+    "description": {
+      "en": "An open-source TypeScript library and editor for building animated explainer videos in code, with a live preview and timing synced to a voiceover.",
+      "zh": "開源的 TypeScript 函式庫與編輯器，用程式碼製作動畫解說影片，可即時預覽，並讓動畫時間對齊旁白。"
+    },
+    "bestFor": {
+      "en": "Turning a technical explanation into a precise animated video that you can edit like code.",
+      "zh": "把技術說明做成精準的動畫影片，並能像改程式碼一樣修改它。"
+    },
+    "addedDate": "2026-12-29",
+    "lastCheckedDate": "2026-12-29",
+    "screenshotCapturedDate": "2026-12-29"
   },
   {
     "id": "reicon",
